@@ -1,16 +1,23 @@
-## Hi there 👋
+```text
+      /\
+     /  \
+    |    |
+    | :) |
+    |____|
 
-<!--
-**pujarisandhya30/pujarisandhya30** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+OS............. Windows 11
+Kernel......... MirAI B.Tech Student
+Languages...... Python, C, Java
+College........ Malla Reddy College of Engineering
+Degree......... B.Tech (CSE-DS)
+Interests...... AI, Data Science, GitHub
+Learning....... Streamlit, Generative AI
+Hobbies........ Coding, YouTube, Learning AI
+GitHub........ pujarisandhya30
+```
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pujarisandhya30&show_icons=true&theme=tokyonight)
 
-Here are some ideas to get you started:
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pujarisandhya30&layout=compact&theme=tokyonight)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+![GitHub Streak](https://streak-stats.demolab.com?user=pujarisandhya30&theme=tokyonight)
+```
